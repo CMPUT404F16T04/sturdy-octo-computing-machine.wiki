@@ -10,7 +10,9 @@ When the button is clicked, an ajax request is sent to update the relationship s
 
 Ajax requests are sent each time a button is clicked to update the relationship sent.
 
-Manage Friends: Upon page load, all friends as displayed with an Unfriend button. When the Unfriend button is selected, the author is unfriended and the button is updated to Accept Friend Request. 
+Manage Friends: Initially, all friends are displayed with an Unfriend button. When the Unfriend button is selected, an ajax request is sent. Upon success, the button is updated to Accept Friend Request. 
+
+Manage Who I Am Following: Initially, all the authors I am following are displayed with an Unfollow button. When the Unfollow button is selected, an ajax request is sent. Upon success, the button is updated to Follow.
 
 ### Pending Friend Requests
 ![Friend Requests](http://i.imgur.com/xRN07zI.png)
