@@ -11,12 +11,12 @@ If a size is provided, it returns pages in this size up to the maximum set on th
 - `GET http://service.ca/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4`  
 
 ### Posts Related  
-[**Single Post Access:** GET /posts/{post_id}](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Single-Post-Access)  
-[**Public Posts Access:** GET /posts/](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Public-Posts-Access)  
-[**Author Visible Posts Access:** GET /author/posts/](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author-Visible-Posts-Access)  
-[**Posts by Author Access:** GET /author/{AUTHOR_ID}/posts/](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Posts-by-Author-Access)  
-[**Comments Access:** GET /posts/{POST_ID}/comments](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Comments-Access)  
+[Single Post Access: **GET /posts/{post_id}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Single-Post-Access)  
+[Public Posts Access: **GET /posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Public-Posts-Access)  
+[Author Visible Posts Access: **GET /author/posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author-Visible-Posts-Access)  
+[Posts by Author Access: **GET /author/{AUTHOR_ID}/posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Posts-by-Author-Access)  
+[Comments Access: **GET /posts/{POST_ID}/comments**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Comments-Access)  
 
 ### Author Related  
-[**Author's Profile Access:** GET /author/{AUTHOR_ID}](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author's-Profile)  
+[Author's Profile Access: **GET /author/{AUTHOR_ID}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author's-Profile)  
 
