@@ -1,0 +1,17 @@
+### Profile Page
+![Profile Page](http://i.imgur.com/ciogWPk.png)
+
+When viewing another author's page, a button will be displayed in the top right corner that allows the user to perform a follow/friend action.
+
+When the button is clicked, an ajax request is sent to update the relationship state. Upon success, the button will be update to display the appropriate action (unfollow, unfriend, follow, or accept friend request) for the new state.
+
+### Manage Friends and Manage Who I Am Following
+![Manage Friends](http://i.imgur.com/kp7989g.png)
+
+Ajax requests are sent in a manner similar to the profile page.
+
+Manage Friends: Upon page load, all friends as displayed with an Unfriend button. When the Unfriend button is selected, the author is unfriended and the button is updated to Accept Friend Request. 
+
+### Pending Friend Requests
+![Friend Requests](http://i.imgur.com/xRN07zI.png)
+When I accept or decline a friend request, an ajax response is sent. Upon success, the friend request is no longer displayed on the page.
