@@ -20,3 +20,10 @@ If a size is provided, it returns pages in this size up to the maximum set on th
 ### Author Related  
 [Author's Profile Access: **GET /author/{AUTHOR_ID}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author's-Profile)  
 
+### Friend Related
+[Friends List Access: **GET /friends/authorid**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Friends-List-Access)
+[Check Friendship Access: **GET /friends/<authorid1>/<authorid2>**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Check-Friendship-Access)
+[Check List Friendship Access: **POST /friends/<authorid>**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Check-List-Friendship-Access)
+[Friend Request Access: **GET /friendrequest>**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Friend-Request-Access)
+
+
