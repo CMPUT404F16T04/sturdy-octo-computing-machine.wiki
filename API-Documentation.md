@@ -16,4 +16,6 @@ If a size is provided, it returns pages in this size up to the maximum set on th
 [**Posts by Author Access:** GET /author/{AUTHOR_ID}/posts/](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Posts-by-Author-Access)  
 
 ### Comments Related  
+[**Comments Access:** GET /posts/{POST_ID}/comments](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Comments-Access)  
+
 ### Author Related  
