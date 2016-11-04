@@ -16,4 +16,5 @@ _Manage Who I Am Following:_ Initially, all the authors I am following are displ
 
 ### Pending Friend Requests
 ![Friend Requests](http://i.imgur.com/xRN07zI.png)
+
 When I accept or decline a friend request, an ajax response is sent. Upon success, the friend request is no longer displayed on the page.
