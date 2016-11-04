@@ -12,7 +12,17 @@ Header: Value
 
 200 Ok ...
 {
-	[ {
+	"query": "comments",
+        # comments about the post
+        # returnss a maximum number of comments
+        # A list of posts
+    	"count": 1023,
+    	"size": 50,
+    	# Does not return next if last page
+        "next": "http://service/posts/{post_id}/comments?page=5",
+    	# Does not return previous if page is 0.
+    	"previous": "http://service/posts/{post_id}/comments?page=3",
+        "comments":[ {
 		"author":{
 		    # ID of the Author (UUID)
 			"id":"de305d54-75b4-431b-adb2-eb6b9e546013",
@@ -27,9 +37,9 @@ Header: Value
 		"comment":"Sick Olde English",
 		"contentType":"text/x-markdown",
 		# ISO 8601 TIMESTAMP
-		"published":"2015-03-09T13:07:04+00:00",
+		"pubDate":"2015-03-09T13:07:04+00:00",
 		# ID of the Comment (UUID)
-		"id":"de305d54-75b4-431b-adb2-eb6b9e546013"
+		"guid":"de305d54-75b4-431b-adb2-eb6b9e546013"
 	}, {
 		"author":{
 		    # ID of the Author (UUID)
@@ -45,9 +55,9 @@ Header: Value
 		"comment":"Leeeeeeeeeeeeeroy!",
 		"contentType":"text/x-markdown",
 		# ISO 8601 TIMESTAMP
-		"published":"2015-03-09T14:15:04+00:00",
+		"pubDate":"2015-03-09T14:15:04+00:00",
 		# ID of the Comment (UUID)
-		"id":"ab405d54-56d7-431b-adb2-eb6b8e165314"
+		"guid":"ab405d54-56d7-431b-adb2-eb6b8e165314"
 	}]
 }
 ```  
