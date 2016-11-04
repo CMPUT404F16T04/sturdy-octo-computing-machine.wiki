@@ -8,7 +8,7 @@
 [Posts by Author Access](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Posts-by-Author-Access)  
 [Comments Access](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Comments-Access)  
 
-**Author Related**  
+**Author Related**    
 [Author's Profile Access](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author's-Profile)  
 
 **Friend Related**
