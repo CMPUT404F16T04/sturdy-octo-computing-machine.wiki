@@ -1,6 +1,6 @@
 ### GET /author/{AUTHOR_ID}/posts/  
 *(not yet implemented)*  
-With HTTP GET it is used to get the contents of all posts created by given AUTHOR_ID that are visible to the currently authenticated user. AUTHOR_ID is required.  
+With HTTP GET it is used to get the contents of all posts created by given AUTHOR_ID that are visible to the currently authenticated user. AUTHOR_ID is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the author, which is required.  
 
 It returns a JSON object that contains the query, the amount of posts, the page size, the next or previous page URL if exists, and of course the list of posts.  
 
