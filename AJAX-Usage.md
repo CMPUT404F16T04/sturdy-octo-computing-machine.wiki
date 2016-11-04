@@ -3,7 +3,7 @@
 
 When viewing another author's page, a button will be displayed in the top right corner that allows the user to perform a follow/friend action.
 
-When the button is clicked, an ajax request is sent to update the relationship state. Upon success, the button will be update to display the appropriate action (unfollow, unfriend, follow, or accept friend request) for the new state.
+When the button is clicked, an ajax request is sent to update the relationship state. Upon success, the button will be updated to display the appropriate action (unfollow, unfriend, follow, or accept friend request) for the new state.
 
 ### Manage Friends and Manage Who I Am Following
 ![Manage Friends](http://i.imgur.com/kp7989g.png)
