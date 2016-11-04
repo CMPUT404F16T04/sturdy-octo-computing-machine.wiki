@@ -1,6 +1,7 @@
 ### GET /author/{AUTHOR_ID}/posts/  
 *(not yet implemented)*  
 With HTTP GET it is used to get the contents of all posts created by given {AUTHOR_ID} that are visible to the currently authenticated user. {AUTHOR_ID} is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the author whom you want to get all their posts from, which is required.  
+One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
 
 It returns a JSON object that contains the query, the amount of posts, the page size, the next or previous page URL if exists, and of course the list of posts.  
 
