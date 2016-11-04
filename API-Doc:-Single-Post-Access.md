@@ -1,6 +1,6 @@
-### GET /posts/{post_id}  
+### GET /posts/{POST_ID}  
 *(not yet implemented)*  
-Used to get the contents of post. With HTTP GET <post_id> is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the post, which is required.  
+Used to get the contents of post. Used with HTTP GET, POST_ID is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the post, which is required.  
 
 It returns a JSON which is an object and cointains an author field, an UUID field that matches the post_id of the request.  
 
