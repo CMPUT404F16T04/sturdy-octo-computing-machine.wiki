@@ -8,7 +8,7 @@ When the button is clicked, an ajax request is sent to update the relationship s
 ### Manage Friends and Manage Who I Am Following
 ![Manage Friends](http://i.imgur.com/kp7989g.png)
 
-Ajax requests are sent in a manner similar to the profile page.
+Ajax requests are sent each time a button is clicked to update the relationship sent.
 
 Manage Friends: Upon page load, all friends as displayed with an Unfriend button. When the Unfriend button is selected, the author is unfriended and the button is updated to Accept Friend Request. 
 
