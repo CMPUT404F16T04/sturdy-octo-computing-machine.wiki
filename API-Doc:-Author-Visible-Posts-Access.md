@@ -29,8 +29,7 @@ Header: Value
 			"origin":"http://whereitcamefrom.com/post/92c4cbd3-2e36-4b53-a66b-01bff793e62d",
 			"description":"This post discusses stuff -- brief",
 			"contentType":"text/plain",
-			"content":"This post is ° ☾ ☆ ¸. ¸ 　★　 :.　 . • ○ ° ★　 .♬～♪ ＶＲＯＯＯＯＭ ♩♬～♪ ． 
-				♩♬～♪ ＶＲＯＯＯＯＭ ♩♬～♪ ° ☾ ☆ ¸. ¸ 　★　 :.　 . • ○ ° ★　 . Yes sir!",
+			"content":"NOPE this ain't a public post. But only to friends of friends.",
 			"author":{
 				"id":"de305d54-75b4-431b-adb2-eb6b9e546013",
 				"host":"http://127.0.0.1:5454/",
@@ -60,14 +59,14 @@ Header: Value
 			]
 			"published":"2015-03-09T13:07:04+00:00",
 			"id":"92c4cbd3-2e36-4b53-a66b-01bff793e62d",
-			"visibility":"PUBLIC"
+			"visibility":"FOAF"
 		}, {
 			"title":"A post title about a post about web dev2",
 			"source":"http://lastplaceigotthisfrom.com/post/yyyyy",
 			"origin":"http://whereitcamefrom.com/post/zzzzz",
 			"description":"This post discusses stuff -- brief",
 			"contentType":"text/plain",
-			"content":"Þā wæs on burgum Bēow geþolode, sē þe in þȳstrum bād, þæt hē dōgora gehwām drēam gehȳrde hlūdne in healle; þǣr wæs hearpan swēg, swutol sang scopes. Sægde sē þe cūðe frum-sceaft fīra feorran reccan",
+			"content":"This is all can see, Þublic wæs on burgum Bēow geþolode, sē þe in þȳstrum bād, þæt hē dōgora gehwām drēam gehȳrde hlūdne in healle; þǣr wæs hearpan swēg, swutol sang scopes. Sægde sē þe cūðe frum-sceaft fīra feorran reccan",
 			"author":{
 				"id":"de305d54-75b4-431b-adb2-eb6b9e546013",
 				"host":"http://127.0.0.1:5454/",
