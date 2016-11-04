@@ -3,7 +3,8 @@
 Used to get all the comments of the post. Used with HTTP GET, {POST_ID} is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the post, which is required.  
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
 
-It returns a JSON object which contains an author field
+It returns a JSON object which contains the number of comments, and how many per page, the next and previous page if exist, and the comment.  
+The comment itself contains the author with it's information like display name, author uuid etc., the comment, the content type, the time of creation, and the comment uuid.  
 
 ##### Here is an example:  
 ```
@@ -14,7 +15,7 @@ Header: Value
 {
 	"query": "comments",
         # comments about the post
-        # returnss a maximum number of comments
+        # returns a maximum number of comments
         # A list of posts
     	"count": 1023,
     	"size": 50,
