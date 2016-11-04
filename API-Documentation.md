@@ -1,5 +1,5 @@
 ### Pagination and Size For Posts & Comments
-*(Not yet implemented)*
+*(Not yet implemented)*  
 For posts and comments you in the GET URL one can also provide page and size.  
 If a page is provided, it returns the results for that page, if no page is provided it returns page 0.    
 If a size is provided, it returns pages in this size up to the maximum set on the server. If no size is provided it returns the default page size.  
