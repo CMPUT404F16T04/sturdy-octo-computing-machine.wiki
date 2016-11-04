@@ -3,7 +3,8 @@
 Used to get the contents of post. Used with HTTP GET, {POST_ID} is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the post, which is required.  
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
 
-It returns a JSON which is an object and contains an author field, an UUID field that matches the post_id of the request.  
+It returns a JSON which is an object and contains the title of the post, the source where the post came from, a description of the post, the content type, the actual post's contents, the author and their details, list of category strings/tags that the post fits in, the total number of comments for this post, the page size, and an URL to the first page comments, the comment's list and its details, the publishing date & time, the uuid of the post, visibility (public, friends, friends of a friend, private, serveronly(only home server can see)).  
+
 
 ##### Here is an example:  
 ```
