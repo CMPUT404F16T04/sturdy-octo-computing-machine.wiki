@@ -1,6 +1,6 @@
 ### GET /friends/{authorid}
 *(not yet implemented)*  
-With HTTP GET it is used to get a list of friends to the specified author. 
+With HTTP GET it is used to get a list of friends to the specified {authorid}. 
 
 It returns a JSON object that contains the query and the list of author friends.  
 
