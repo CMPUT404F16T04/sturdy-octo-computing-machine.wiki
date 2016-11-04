@@ -2,11 +2,12 @@
 For posts and comments you in the GET URL one can also provide page and size.  
 If a page is provided, it returns the results for that page, if no page is provided it returns page 0.    
 If a size is provided, it returns pages in this size up to the maximum set on the server. If no size is provided it returns the default page size.  
-Example:  
-`GET http://service.ca/author/posts?page=4&size=50`  
-`GET http://service.ca/author/posts?page=4`  
-`GET http://service.ca/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4&size=50`  
-`GET http://service.ca/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4`  
+
+**Examples:**  
+- `GET http://service.ca/author/posts?page=4&size=50`  
+- `GET http://service.ca/author/posts?page=4`  
+- `GET http://service.ca/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4&size=50`  
+- `GET http://service.ca/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4`  
 
 ### Posts Related  
 [**Single Post Access:** GET /posts/{post_id}](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Single-Post-Access)  
