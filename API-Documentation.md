@@ -1,3 +1,7 @@
+### Node interconnection:  
+Adding a Node via admin panel, create user for that node object but you can leave the "approve" that user account to false, basic-auth still works with unapproved accounts. Deleting the node will delete the associated user too.  
+_Todo: store own basic-auth user account so self can access their node, the above gives their node access to our api only._
+
 ### Pagination and Size For Posts & Comments
 *(Not yet implemented)*  
 For posts and comments in the GET URL one can also provide page and size.  
