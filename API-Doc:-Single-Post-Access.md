@@ -1,5 +1,5 @@
-### GET /posts/{POST_ID}  
-*(not yet implemented)*  
+### GET api/posts/{POST_ID}  
+  
 Used to get the contents of post. Used with HTTP GET, {POST_ID} is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the post, which is required.  
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
 
