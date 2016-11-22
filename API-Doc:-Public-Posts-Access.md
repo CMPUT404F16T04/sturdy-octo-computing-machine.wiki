@@ -1,5 +1,5 @@
-### GET /posts/
-*(not yet implemented)*  
+### GET api/posts/
+  
 With HTTP GET it is used to get the contents of all posts that are marked as public on the server.  
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
 
