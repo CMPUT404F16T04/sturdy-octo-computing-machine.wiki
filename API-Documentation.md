@@ -1,6 +1,6 @@
 ### Node interconnection:  
 Adding a Node via admin panel, create user for that node object but you can leave the "approve" that user account to false, basic-auth still works with unapproved accounts. Deleting the node will delete the associated user too.  
-_Todo: store own basic-auth user account so self can access their node, the above gives their node access to our api only._
+Node will also store a textual form of the id and password to connect and gain access to the foreign node.
 
 ### Pagination and Size For Posts & Comments
 *(Not yet implemented)*  
@@ -15,19 +15,19 @@ If a size is provided, it returns pages in this size up to the maximum set on th
 - `GET http://service.ca/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4`  
 
 ### Posts Related  
-[Single Post Access: **GET /posts/{post_id}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Single-Post-Access)  
-[Public Posts Access: **GET /posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Public-Posts-Access)  
-[Author Visible Posts Access: **GET /author/posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author-Visible-Posts-Access)  
-[Posts by Author Access: **GET /author/{AUTHOR_ID}/posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Posts-by-Author-Access)  
-[Comments Access: **GET /posts/{POST_ID}/comments**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Comments-Access)  
+[Single Post Access: **GET api/posts/{post_id}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Single-Post-Access)  
+[Public Posts Access: **GET api/posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Public-Posts-Access)  
+[Author Visible Posts Access: **GET api/author/posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author-Visible-Posts-Access)  
+[Posts by Author Access: **GET api/author/{AUTHOR_ID}/posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Posts-by-Author-Access)  
+[Comments Access: **GET api/posts/{POST_ID}/comments**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Comments-Access)  
 
 ### Author Related  
-[Author's Profile Access: **GET /author/{AUTHOR_ID}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author's-Profile)  
+[Author's Profile Access: **GET api/author/{AUTHOR_ID}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author's-Profile)  
 
 ### Friend Related
-[Friends List Access: **GET /friends/{authorid}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Friends-List-Access)  
-[Check Friendship Access: **GET /friends/{authorid1}/{authorid2}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Check-Friendship-Access)  
-[Check List Friendship Access: **POST /friends/{authorid}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Check-List-Friendship-Access)  
-[Friend Request Access: **POST /friendrequest**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Friend-Request-Access)  
+[Friends List Access: **GET api/friends/{authorid}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Friends-List-Access)  
+[Check Friendship Access: **GET api/friends/{authorid1}/{authorid2}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Check-Friendship-Access)  
+[Check List Friendship Access: **POST api/friends/{authorid}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Check-List-Friendship-Access)  
+[Friend Request Access: **POST api/friendrequest**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Friend-Request-Access)  
 
 
