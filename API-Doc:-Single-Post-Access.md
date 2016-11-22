@@ -8,7 +8,7 @@ It returns a JSON which is an object and contains the title of the post, the sou
 
 ##### Here is an example:  
 ```
-GET /posts/92c4cbd3-2e36-4b53-a66b-01bff793e62d HTTP/1.1
+GET api/posts/92c4cbd3-2e36-4b53-a66b-01bff793e62d HTTP/1.1
 Header: Value
 
 200 Ok ...
