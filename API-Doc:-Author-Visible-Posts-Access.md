@@ -1,5 +1,5 @@
-### GET /author/posts/  
-*(not yet implemented)*  
+### GET api/author/posts/  
+
 With HTTP GET it is used to get the contents of all posts that are visible to the currently authenticated user.  
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
 
