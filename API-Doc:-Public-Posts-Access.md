@@ -7,7 +7,7 @@ It returns a JSON object that contains the query, the amount of posts, the page 
 
 ##### Here is an example of a response that contains 2 posts:  
 ```
-GET /posts/ HTTP/1.1
+GET api/posts/ HTTP/1.1
 Header: Value
 
 200 Ok ...
