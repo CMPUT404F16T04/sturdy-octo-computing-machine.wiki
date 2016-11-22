@@ -1,5 +1,5 @@
-### POST /friendrequest
-*(not yet implemented)*  
+### POST api/friendrequest
+  
 With HTTP POST it is used to become friends with a user. Unfriending is done locally without API.
 
 Sending a JSON object as the body of the POST with the query type, details of the requesting author's ID, host, display name, and the requested friend's id, host, displayName, and url.
