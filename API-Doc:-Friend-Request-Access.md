@@ -6,7 +6,7 @@ Sending a JSON object as the body of the POST with the query type, details of th
 
 ##### Here is an example of a request for a frient:  
 ```
-POST /friends/de305d54-75b4-431b-adb2-eb6b9e546013/ae345d54-75b4-431b-adb2-fb6b9e547891 HTTP/1.1
+POST api/friends/de305d54-75b4-431b-adb2-eb6b9e546013/ae345d54-75b4-431b-adb2-fb6b9e547891 HTTP/1.1
 
 {
 	"query":"friendrequest",
