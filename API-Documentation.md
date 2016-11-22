@@ -20,6 +20,7 @@ If a size is provided, it returns pages in this size up to the maximum set on th
 [Author Visible Posts Access: **GET api/author/posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author-Visible-Posts-Access)  
 [Posts by Author Access: **GET api/author/{AUTHOR_ID}/posts/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Posts-by-Author-Access)  
 [Comments Access: **GET api/posts/{POST_ID}/comments**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Comments-Access)  
+[Image Access: **GET api/images/{IMAGE_ID}/**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Image-Access)  
 
 ### Author Related  
 [Author's Profile Access: **GET api/author/{AUTHOR_ID}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Author's-Profile)  
