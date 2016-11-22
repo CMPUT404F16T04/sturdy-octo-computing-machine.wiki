@@ -1,5 +1,5 @@
-### GET /friends/{authorid1}/{authorid2}
-*(not yet implemented)*  
+### GET api/friends/{authorid1}/{authorid2}
+  
 With HTTP GET it is used to checked whether {authorid1} and {authorid2} are friends. 
 
 It returns a JSON object that contains the query, the specified authors, and a boolean of whether the authors are friends.  
