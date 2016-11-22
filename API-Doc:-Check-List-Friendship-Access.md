@@ -1,5 +1,5 @@
-### POST /friends/{authorid}
-*(not yet implemented)*  
+### POST api/friends/{authorid}
+  
 With HTTP POST, ask whether an author is friends with a list of authors.
 
 Sending a JSON object as the body of the POST with the query type, a main authorid and then a list of authorids we want to know if the original authorid is friends with. The response JSON will include the query, the author we asked about, and then a list of author's authorids that are friends with the original authorid. 
