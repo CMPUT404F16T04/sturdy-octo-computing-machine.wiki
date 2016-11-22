@@ -1,4 +1,4 @@
-### GET /posts/{POST_ID}/comments  
+### GET api/posts/{POST_ID}/comments  
 *(not yet implemented)*  
 Used to get all the comments of the post. Used with HTTP GET, {POST_ID} is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the post, which is required.  
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
@@ -8,7 +8,7 @@ The comment itself contains the author with it's information like display name, 
 
 ##### Here is an example:  
 ```
-GET /posts/92c4cbd3-2e36-4b53-a66b-01bff793e62d/comments HTTP/1.1
+GET api/posts/92c4cbd3-2e36-4b53-a66b-01bff793e62d/comments HTTP/1.1
 Header: Value
 
 200 Ok ...
