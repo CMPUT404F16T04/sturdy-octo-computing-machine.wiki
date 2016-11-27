@@ -1,6 +1,9 @@
 ### GET api/author/posts/  
 
-With HTTP GET it is used to get the contents of all posts that are visible to the currently authenticated user. This means all posts will be sent except posts marked as SERVERONLY. 
+With HTTP GET it is used to get the contents of all posts that are visible to the currently authenticated user. 
+
+This means all posts will be sent except posts marked as SERVERONLY. 
+
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
 
 It returns a JSON object that contains the query, the amount of posts, the page size, the next or previous page URL if exists, and of course the list of posts.  
