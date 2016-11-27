@@ -6,7 +6,7 @@ When viewing another author's page, a button will be displayed in the top right 
 When the button is clicked, an ajax request is sent to update the relationship state. Upon success, the appropriate status (following, friend request sent) will be displayed as read-only text.
 
 ### Manage Friends and Manage Who I Am Following
-![Manage Friends](http://imgur.com/PcmvFFd)
+![Manage Friends](http://i.imgur.com/PcmvFFd.png)
 
 Ajax requests are sent each time a button is clicked to update the relationship.
 
