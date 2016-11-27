@@ -8,10 +8,10 @@ If a page is provided, it returns the results for that page, if no page is provi
 If a size is provided, it returns pages in this size up to the maximum set on the server. If no size is provided it returns the default page size.  
 
 **Examples:**  
-- `GET http://service.ca/api/author/posts?page=4&size=50`  
-- `GET http://service.ca/api/author/posts?page=4`  
-- `GET http://service.ca/api/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4&size=50`  
-- `GET http://service.ca/api/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4`  
+- `GET http://cmput404f16t04dev.herokuapp.com/api/author/posts?page=4&size=50`  
+- `GET http://cmput404f16t04dev.herokuapp.com/api/author/posts?page=4`  
+- `GET http://cmput404f16t04dev.herokuapp.com/api/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4&size=50`  
+- `GET http://cmput404f16t04dev.herokuapp.com/api/author/posts/de305d54-75b4-431b-adb2-eb6b9e546013/comments?page=4`  
 
 ### Posts Related  
 [Single Post Access: **GET api/posts/{post_id}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Single-Post-Access)  
@@ -29,5 +29,4 @@ If a size is provided, it returns pages in this size up to the maximum set on th
 [Check Friendship Access: **GET api/friends/{authorid1}/{authorid2}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Check-Friendship-Access)  
 [Check List Friendship Access: **POST api/friends/{authorid}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Check-List-Friendship-Access)  
 [Friend Request Access: **POST api/friendrequest**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Friend-Request-Access)  
-
 
