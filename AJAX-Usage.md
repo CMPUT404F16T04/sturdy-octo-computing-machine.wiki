@@ -1,20 +1,20 @@
 ### Profile Page
-![Profile Page](http://i.imgur.com/ciogWPk.png)
+![Profile Page](http://i.imgur.com/PFm5FR1.png)
 
-When viewing another author's page, a button will be displayed in the top right corner that allows the user to perform a follow/friend action.
+When viewing another author's page, a button will be displayed in the top right corner that allows the user to perform a follow/friend action if the author has no relationship with the profile author.
 
-When the button is clicked, an ajax request is sent to update the relationship state. Upon success, the button will be updated to display the appropriate action (unfollow, unfriend, follow, or accept friend request) for the new state.
+When the button is clicked, an ajax request is sent to update the relationship state. Upon success, the appropriate status (following, friend request sent) will be displayed as read-only text.
 
 ### Manage Friends and Manage Who I Am Following
-![Manage Friends](http://i.imgur.com/kp7989g.png)
+![Manage Friends](http://imgur.com/PcmvFFd)
 
-Ajax requests are sent each time a button is clicked to update the relationship sent.
+Ajax requests are sent each time a button is clicked to update the relationship.
 
-_Manage Friends:_ Initially, all friends are displayed with an Unfriend button. When the Unfriend button is selected, an ajax request is sent. Upon success, the button is updated to Accept Friend Request. 
+_Manage Friends:_ When the Delete button is selected, an ajax request is sent. Upon success, the author's row is removed from the table.
 
-_Manage Who I Am Following:_ Initially, all the authors I am following are displayed with an Unfollow button. When the Unfollow button is selected, an ajax request is sent. Upon success, the button is updated to Follow.
+_Manage Who I Am Following:_ When the Unfollow button is selected, an ajax request is sent. Upon success, the author's row is removed from the table.
 
 ### Pending Friend Requests
-![Friend Requests](http://i.imgur.com/xRN07zI.png)
+![Friend Requests](http://i.imgur.com/c69wcCd.png)
 
-When I accept or decline a friend request, an ajax response is sent. Upon success, the friend request is no longer displayed on the page.
+When a friend request is accepted or declined, an ajax request is sent. Upon success, the friend request is no longer displayed on the page.
