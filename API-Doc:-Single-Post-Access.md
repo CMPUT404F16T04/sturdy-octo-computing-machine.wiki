@@ -1,4 +1,4 @@
-### GET api/posts/{POST_ID}  
+### GET /api/posts/{POST_ID}  
   
 Used to get the contents of post. Used with HTTP GET, {POST_ID} is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the post, which is required.  
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
@@ -8,7 +8,7 @@ It returns a JSON which is an object and contains the title of the post, the sou
 
 ##### Here is an example:  
 ```
-GET api/posts/92c4cbd3-2e36-4b53-a66b-01bff793e62d HTTP/1.1
+GET /api/posts/92c4cbd3-2e36-4b53-a66b-01bff793e62d HTTP/1.1
 Header: Value
 
 200 Ok ...
