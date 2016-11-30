@@ -1,4 +1,4 @@
-### GET api/friends/{authorid}
+### GET /api/friends/{authorid}
   
 With HTTP GET it is used to get a list of friends to the specified {authorid}. 
 
@@ -6,7 +6,7 @@ It returns a JSON object that contains the query and the list of author friends.
 
 ##### Here is an example of a response that contains 2 author friends:  
 ```
-GET api/friends/eh305354-25b4-430b-a1b2-eb6c8e546a22 HTTP/1.1
+GET /api/friends/eh305354-25b4-430b-a1b2-eb6c8e546a22 HTTP/1.1
 Header: Value
 
 200 Ok ...
