@@ -1,4 +1,4 @@
-### GET api/posts/
+### GET /api/posts/
   
 With HTTP GET it is used to get the contents of all posts that are marked as public on the server.  
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
@@ -7,7 +7,7 @@ It returns a JSON object that contains the query, the amount of posts, the page 
 
 ##### Here is an example of a response that contains 2 posts:  
 ```
-GET api/posts/ HTTP/1.1
+GET /api/posts/ HTTP/1.1
 Header: Value
 
 200 Ok ...
