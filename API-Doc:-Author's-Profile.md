@@ -1,12 +1,12 @@
-### GET api/author/{AUTHOR_ID}  
-*(not yet implemented)*  
+### GET /api/author/{AUTHOR_ID}  
+
 Used to get the profile of the author. Used with HTTP GET, {AUTHOR_ID} is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the author, which is required.  
 
 It returns a JSON object and contains the UUID of the author, the host, display name, the author url, a list of their friends, and optional attributes like bio.   
 
 ##### Here is an example:  
 ```
-GET api/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e HTTP/1.1
+GET /api/author/9de17f29c12e8f97bcbbd34cc908f1baba40658e HTTP/1.1
 Header: Value
 
 200 Ok ...
