@@ -30,3 +30,6 @@ If a size is provided, it returns pages in this size up to the maximum set on th
 [Check List Friendship Access: **POST api/friends/{authorid}**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Check-List-Friendship-Access)  
 [Friend Request Access: **POST api/friendrequest**](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Friend-Request-Access)  
 
+## Service/Host Name
+Note that all of the above endpoints are appended to the host name of the server. EG: When running locally, they would (probably) be appended to '127.0.0.1:8000', such as '127.0.0.1:8000/api/posts'. At the time of writing, the application is available at 'http://cmput404f16t04dev.herokuapp.com' as well.
+
