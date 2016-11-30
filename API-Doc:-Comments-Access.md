@@ -1,3 +1,7 @@
+[GET api/posts/{POST_ID}/comments](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Comments-Access#get-apipostspost_idcomments
+)  
+[POST api/posts/{POST_ID}/comments](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Doc:-Comments-Access#post-apipostspost_idcomments)  
+
 ### GET api/posts/{POST_ID}/comments  
 Used to get all the comments of the post. Used with HTTP GET, {POST_ID} is the [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier) of the post, which is required.  
 One can add [pagination query strings.](https://github.com/CMPUT404F16T04/sturdy-octo-computing-machine/wiki/API-Documentation#pagination-and-size-for-posts--comments)  
