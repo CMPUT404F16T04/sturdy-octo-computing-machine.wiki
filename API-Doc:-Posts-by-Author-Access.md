@@ -1,4 +1,4 @@
-### GET api/author/{AUTHOR_ID}/posts/  
+### GET /api/author/{AUTHOR_ID}/posts/  
 
 With HTTP GET it is used to get the contents of all posts created by given {AUTHOR_ID} that are visible to the currently authenticated user. {AUTHOR_ID} is the [UUID]
 
@@ -11,7 +11,7 @@ It returns a JSON object that contains the query, the amount of posts, the page 
 
 ##### Here is an example that contains 2 posts by example user Lara Croft (UUID: de305d54-75b4-431b-adb2-eb6b9e546013):  
 ```
-GET api/posts/ HTTP/1.1
+GET /api/posts/ HTTP/1.1
 Header: Value
 
 200 Ok ...
