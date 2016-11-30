@@ -1,4 +1,4 @@
-### GET api/author/posts/  
+### GET /api/author/posts/  
 
 With HTTP GET it is used to get the contents of all posts that are visible to the currently authenticated user. 
 
@@ -10,7 +10,7 @@ It returns a JSON object that contains the query, the amount of posts, the page 
 
 ##### Here is an example of a response that contains 2 posts:  
 ```
-GET api/posts/ HTTP/1.1
+GET /api/posts/ HTTP/1.1
 Header: Value
 
 200 Ok ...
